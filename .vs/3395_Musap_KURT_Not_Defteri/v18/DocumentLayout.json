@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MUSAP_KURT\\10ATP_3395_Musap_KURT_Not_Defteri\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2799D1D2-516C-4282-B5B5-EEC741240B5B}|3395_Musap_KURT_Not_Defteri\\3395_Musap_KURT_Not_Defteri.csproj|d:\\musap_kurt\\10atp_3395_musap_kurt_not_defteri\\3395_musap_kurt_not_defteri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2799D1D2-516C-4282-B5B5-EEC741240B5B}|3395_Musap_KURT_Not_Defteri\\3395_Musap_KURT_Not_Defteri.csproj|solutionrelative:3395_musap_kurt_not_defteri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2799D1D2-516C-4282-B5B5-EEC741240B5B}|3395_Musap_KURT_Not_Defteri\\3395_Musap_KURT_Not_Defteri.csproj|D:\\MUSAP_KURT\\10ATP_3395_Musap_KURT_Not_Defteri\\3395_musap_kurt_not_defteri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2799D1D2-516C-4282-B5B5-EEC741240B5B}|3395_Musap_KURT_Not_Defteri\\3395_Musap_KURT_Not_Defteri.csproj|solutionrelative:3395_musap_kurt_not_defteri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\MUSAP_KURT\\10ATP_3395_Musap_KURT_Not_Defteri\\3395_Musap_KURT_Not_Defteri\\Form1.cs",
+              "RelativeDocumentMoniker": "3395_Musap_KURT_Not_Defteri\\Form1.cs",
+              "ToolTip": "D:\\MUSAP_KURT\\10ATP_3395_Musap_KURT_Not_Defteri\\3395_Musap_KURT_Not_Defteri\\Form1.cs",
+              "RelativeToolTip": "3395_Musap_KURT_Not_Defteri\\Form1.cs",
+              "ViewState": "AgIAADQCAAAAAAAAAAAvwEUCAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:02:59.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "D:\\MUSAP_KURT\\10ATP_3395_Musap_KURT_Not_Defteri\\3395_Musap_KURT_Not_Defteri\\Form1.cs",
+              "RelativeDocumentMoniker": "3395_Musap_KURT_Not_Defteri\\Form1.cs",
+              "ToolTip": "D:\\MUSAP_KURT\\10ATP_3395_Musap_KURT_Not_Defteri\\3395_Musap_KURT_Not_Defteri\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "3395_Musap_KURT_Not_Defteri\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:02:59.69Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

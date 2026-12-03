@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3395_Musap_KURT_Not_Defteri", "3395_Musap_KURT_Not_Defteri\3395_Musap_KURT_Not_Defteri.csproj", "{2799D1D2-516C-4282-B5B5-EEC741240B5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2799D1D2-516C-4282-B5B5-EEC741240B5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2799D1D2-516C-4282-B5B5-EEC741240B5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2799D1D2-516C-4282-B5B5-EEC741240B5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2799D1D2-516C-4282-B5B5-EEC741240B5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CDEE2340-151B-44D8-8C81-B724260D4797}
+	EndGlobalSection
+EndGlobal
